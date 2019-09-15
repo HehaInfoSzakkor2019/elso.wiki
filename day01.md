@@ -47,7 +47,7 @@ Info szakkör
     * lásd https://hehainfoszakkor2019.github.io/elso/1-minta.html
   * Színek
 ```
-<body bgcolor="yellow">
+<body style="background-color:yellow;">
 ```
    * [w3schools színek](https://www.w3schools.com/colors/default.asp)
       * https://www.w3schools.com/tags/ref_colornames.asp
