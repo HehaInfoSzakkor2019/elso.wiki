@@ -6,8 +6,13 @@ Info szakkör
   * egy példa oldal https://hehainfoszakkor2019.github.io/elso/1-minta.html
 
 # 2019. szeptember 16.
-  A mai célunk egy kis oldal készítése. Legyen kedvenc vers, film, figura... némi szöveg, kép és hivatkozás valahova.
-  * mint ez: https://hehainfoszakkor2019.github.io/elso/minta.html
+  A mai célunk egy kis oldal készítése. 
+  * Mindeki válasszon magának egy jelet: egy figura, tárgy, film szereplő. 
+  * Készítsünk egy kis oldalt, olyasmit mint a hozzá tartozó wikipedia cikk
+    * azaz van benne szöv, kép, kiemelés, hivatkozás
+  * minta
+    * [egy üres oldal](https://hehainfoszakkor2019.github.io/elso/minta.html)
+    * [anulu](https://hehainfoszakkor2019.github.io/elso/minta.html)
 
 # Lecke
   * Mi a HTML? Mit jelent, hogy Hypertext Markup Language.
