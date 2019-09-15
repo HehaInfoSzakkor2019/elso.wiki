@@ -1,9 +1,7 @@
 # Első nap
 
 # Bevezető
-Info szakkör
-  * Üres minta oldal https://hehainfoszakkor2019.github.io/elso
-  * egy példa oldal https://hehainfoszakkor2019.github.io/elso/1-minta.html
+Info szakkör, Herceghalom...
 
 # 2019. szeptember 16.
   A mai célunk egy kis oldal készítése. 
@@ -12,6 +10,7 @@ Info szakkör
     * azaz van benne szöv, kép, kiemelés, hivatkozás
   * minta
     * [egy üres oldal](https://hehainfoszakkor2019.github.io/elso/minta.html)
+  * egy példa oldal https://hehainfoszakkor2019.github.io/elso/1-minta.html
     * [anulu](https://hehainfoszakkor2019.github.io/elso/anulu.html)
 
 # Lecke
