@@ -12,7 +12,7 @@ Info szakkör
     * azaz van benne szöv, kép, kiemelés, hivatkozás
   * minta
     * [egy üres oldal](https://hehainfoszakkor2019.github.io/elso/minta.html)
-    * [anulu](https://hehainfoszakkor2019.github.io/elso/minta.html)
+    * [anulu](https://hehainfoszakkor2019.github.io/elso/anulu.html)
 
 # Lecke
   * Mi a HTML? Mit jelent, hogy Hypertext Markup Language.
