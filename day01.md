@@ -14,6 +14,7 @@ Info szakkör, Herceghalom...
     * [anulu](https://hehainfoszakkor2019.github.io/elso/anulu.html)
 
 # Lecke
+## w3schools
   * Mi a HTML? Mit jelent, hogy Hypertext Markup Language.
     * "Hiperszöveg leírónyelv" rövidítése angolul. Az a nyelv, amelynek segítségével weboldalakat lehet létrehozni. 
     * Egy HTML-oldal folyamatos kódolt szöveget tartalmaz, az oldal tartalma és a megjelenítéséhez szükséges elemek egyelege.
@@ -118,3 +119,13 @@ Info szakkör, Herceghalom...
        * [w3.css](https://www.w3schools.com/w3css/default.asp)
   * HTML5
     * [HTML5 elemek](https://www.w3schools.com/html/html5_new_elements.asp)
+
+## GitHub
+  * Feliratkozás: SignUp:
+  * meghívó elfogadása:
+  * Keresd meg a [HehaInfoSzakkor2019](https://github.com/HehaInfoSzakkor2019)
+  * Fork
+![](github_step2.jpg)
+  * Settings
+![](github_step3-jpg)
+  * Hajrá...
