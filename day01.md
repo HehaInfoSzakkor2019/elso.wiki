@@ -125,7 +125,7 @@ Info szakkör, Herceghalom...
   * meghívó elfogadása:
   * Keresd meg a [HehaInfoSzakkor2019](https://github.com/HehaInfoSzakkor2019)
   * Fork
-![](github_step2.jpg)
+![](https://hehainfoszakkor2019.github.io/elso/github_step2.jpg)
   * Settings
-![](github_step3-jpg)
+![](https://hehainfoszakkor2019.github.io/elso/github_step3.jpg)
   * Hajrá...
