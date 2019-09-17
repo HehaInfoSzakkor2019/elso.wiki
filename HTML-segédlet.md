@@ -9,6 +9,11 @@
  </body>
 </html>
 ```
+* A HTML oldal mindig csak szöveg leírása, annak megjelenítése a böngésző feladata.
+  * A böngésző dönti el, hogy egy módosító hatása miként jelenik meg.
+  * megj: ellenben egy képpel, ami mindenhol pont ugyanúgy néz ki, 
+  * a HTML kinéze változhat gépről gépre, de megváltozhat az ablak átméretezésétől is.
+
 ## szövek módosítók, kiemelések
 ```
 <h?> heading </h?>	Heading (h1 for largest to h6 for smallest)
